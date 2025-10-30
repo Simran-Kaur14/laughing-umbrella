@@ -1,0 +1,131 @@
+.profile-picture{
+    border-radius: 49%;
+    border: 2px solid black;
+}
+
+h1{
+    font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 5.625rem;
+    color: #A3485A;
+}
+
+h2{
+    margin-bottom: 50px;
+}
+
+h3{
+    text-align: center;
+    margin-bottom: 100px;
+    font-size: 4rem;
+    padding: 10px;
+}
+
+h4{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: black;
+}
+
+
+.skill-explanation{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+
+
+.education-explanation{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.btn{
+    background-color: #A3485A;
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 10px 20px 10px 20px;
+    margin-top: 30px;
+}
+
+
+.picture{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.link{
+    text-align: center;
+    font-size: 1.25rem;
+}
+
+.first-container{
+    margin-bottom: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.second-container{
+    margin-bottom: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.third-container{
+    margin-bottom: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.fourth-container{
+    margin-bottom: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.fifth-container{
+    margin-bottom: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+.sixth-container{
+    margin-bottom: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+
+.contactexplanation{
+    text-align: center;
+}
+
+p{
+    font-size: 1.5rem;
+    color: #842A3B;
+}
+
+ul{
+    list-style-type: none;
+}
+
+
+
